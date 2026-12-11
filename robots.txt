@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elcars312.netlify.app/sitemap.xml
